@@ -7,6 +7,32 @@ You can also pass a URL directly: `/ingest https://example.com/article`
 ## Queue
 
 <!-- Add URLs below this line, one per line -->
+- [Week Progress](https://simonwillison.net/2026/Nov/30/week-progress/) <!-- feed: Simon Willison 2026-12-01 -->
+- [Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison](https://simonwillison.net/2026/Nov/29/lennys-podcast/) <!-- feed: Simon Willison 2026-12-01 -->
+- [sqlite-utils 4.2.2](https://simonwillison.net/2026/Nov/29/sqlite-utils/) <!-- feed: Simon Willison 2026-12-01 -->
+- [Code-driven AI illustrations are more useful than images from dedicated image models](https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/) <!-- feed: Simon Willison 2026-12-01 -->
+- [datasette-charts-pie 0.1a0](https://simonwillison.net/2026/Nov/28/datasette-charts-pie/) <!-- feed: Simon Willison 2026-12-01 -->
+- [datasette-charts 0.5a0](https://simonwillison.net/2026/Nov/28/datasette-charts/) <!-- feed: Simon Willison 2026-12-01 -->
+- [datasette-charts 0.4a0](https://simonwillison.net/2026/Nov/27/datasette-charts/) <!-- feed: Simon Willison 2026-12-01 -->
+- [datasette-mcp 0.4](https://simonwillison.net/2026/Nov/27/datasette-mcp/) <!-- feed: Simon Willison 2026-12-01 -->
+- [Quoting Jack Despain Zhou](https://simonwillison.net/2026/Nov/26/jack-despain-zhou/) <!-- feed: Simon Willison 2026-12-01 -->
+- [sqlite3_rsync: Database Remote-Copy Tool For SQLite](https://simonwillison.net/2026/Nov/26/sqlite3-rsync/) <!-- feed: Simon Willison 2026-12-01 -->
+- [The New York Times warns photographers not to update Photoshop over AI features](https://simonwillison.net/2026/Nov/26/hn-50651685/) <!-- feed: Simon Willison 2026-12-01 -->
+- [Quoting Scott Aaronson](https://simonwillison.net/2026/Nov/25/scott-aaronson/) <!-- feed: Simon Willison 2026-12-01 -->
+- [datasette-charts 0.3a0](https://simonwillison.net/2026/Nov/25/datasette-charts/) <!-- feed: Simon Willison 2026-12-01 -->
+- [Three LLM inflection points in twelve months](https://simonwillison.net/2026/Nov/24/llm-inflection-points/) <!-- feed: Simon Willison 2026-12-01 -->
+- [GPT 6.2 Astra Solves a Historical Mystery](https://simonwillison.net/2026/Nov/24/astra-historical-mystery/) <!-- feed: Simon Willison 2026-12-01 -->
+- [datasette-charts 0.2a1](https://simonwillison.net/2026/Nov/24/datasette-charts-2/) <!-- feed: Simon Willison 2026-12-01 -->
+- [datasette-charts 0.2a0](https://simonwillison.net/2026/Nov/24/datasette-charts/) <!-- feed: Simon Willison 2026-12-01 -->
+- [datasette-agent 0.7a1](https://simonwillison.net/2026/Nov/24/datasette-agent/) <!-- feed: Simon Willison 2026-12-01 -->
+- [GLM-5.4: Toward Generalized Coding with Our First Loop Transformer](https://simonwillison.net/2026/Nov/23/glm-54/) <!-- feed: Simon Willison 2026-12-01 -->
+- [Ladybird's first alpha release](https://simonwillison.net/2026/Nov/23/ladybird/) <!-- feed: Simon Willison 2026-12-01 -->
+- [llm-glm 0.1](https://simonwillison.net/2026/Nov/23/llm-glm/) <!-- feed: Simon Willison 2026-12-01 -->
+- [datasette-charts 0.1a0](https://simonwillison.net/2026/Nov/23/datasette-charts/) <!-- feed: Simon Willison 2026-12-01 -->
+- [Select Styling Specimens](https://simonwillison.net/2026/Nov/22/select-styling/) <!-- feed: Simon Willison 2026-12-01 -->
+- [Muru](https://simonwillison.net/2026/Nov/21/muru/) <!-- feed: Simon Willison 2026-12-01 -->
+- [Quoting Ravi Vakil](https://simonwillison.net/2026/Nov/20/ravi-vakil/) <!-- feed: Simon Willison 2026-12-01 -->
+
 - [Adam Tornhill: How Long Should a Function Be? (And Why It's the Wrong Question to Ask)](https://adamtornhill.substack.com/p/how-long-should-a-function-be-and)
 - [Fowler: Structured-Prompt-Driven Development (SPDD)](https://martinfowler.com/articles/structured-prompt-driven/)
 - [Daniel Schleicher: Removing Ambiguity with Spec-Driven Development](https://www.danielschleicher.com/software/engineering,/ai,/spec-driven/development/2026/01/04/removing-ambiguity-with-spec-driven-development.html)
